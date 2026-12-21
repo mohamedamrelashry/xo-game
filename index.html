@@ -9,6 +9,50 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-  
+  <main class="app">
+    <header class="header">
+      <p class="eyebrow">TWO PLAYER GAME</p>
+      <h1>XO <span>ARENA</span></h1>
+      <p class="subtitle">A little strategy. A lot of fun.</p>
+    </header>
+
+    <section class="scoreboard" aria-label="Scoreboard">
+      <div class="score-card score-x">
+        <span class="score-label">PLAYER X</span>
+        <strong id="score-x">0</strong>
+      </div>
+      <div class="score-card score-draw">
+        <span class="score-label">DRAWS</span>
+        <strong id="score-draw">0</strong>
+      </div>
+      <div class="score-card score-o">
+        <span class="score-label">PLAYER O</span>
+        <strong id="score-o">0</strong>
+      </div>
+    </section>
+
+    <section class="game-panel" aria-label="Tic-Tac-Toe game">
+      <div class="game-status" id="status" role="status" aria-live="polite">
+        Player X's turn
+      </div>
+      <div class="board" id="board" role="grid" aria-label="Tic-Tac-Toe board">
+        <button class="cell" data-cell="0" role="gridcell" aria-label="Row 1, column 1"></button>
+        <button class="cell" data-cell="1" role="gridcell" aria-label="Row 1, column 2"></button>
+        <button class="cell" data-cell="2" role="gridcell" aria-label="Row 1, column 3"></button>
+        <button class="cell" data-cell="3" role="gridcell" aria-label="Row 2, column 1"></button>
+        <button class="cell" data-cell="4" role="gridcell" aria-label="Row 2, column 2"></button>
+        <button class="cell" data-cell="5" role="gridcell" aria-label="Row 2, column 3"></button>
+        <button class="cell" data-cell="6" role="gridcell" aria-label="Row 3, column 1"></button>
+        <button class="cell" data-cell="7" role="gridcell" aria-label="Row 3, column 2"></button>
+        <button class="cell" data-cell="8" role="gridcell" aria-label="Row 3, column 3"></button>
+      </div>
+      <div class="actions">
+        <button class="button button-primary" id="restart">Restart round</button>
+        <button class="button button-secondary" id="reset-score">Reset scores</button>
+      </div>
+    </section>
+
+    <footer>Made with HTML, CSS &amp; JavaScript</footer>
+  </main>
 </body>
 </html>
