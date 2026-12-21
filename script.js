@@ -108,3 +108,8 @@ if (winningCombination !== null) {
 
     return;
 }
+if (board.every(cell => cell !== null)) {
+    gameOver = true;
+    statusElement.textContent = "It's a draw!";
+    return;
+}
