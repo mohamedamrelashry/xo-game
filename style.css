@@ -204,3 +204,17 @@ footer {
   font-size: .8rem;
 }
 
+/* Responsive design */
+@media (max-width: 380px) {
+  .game-panel {
+    padding: 14px;
+  }
+
+  .board {
+    gap: 7px;
+  }
+
+  .actions {
+    grid-template-columns: 1fr;
+  }
+}
