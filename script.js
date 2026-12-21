@@ -80,3 +80,18 @@ function resetBoard() {
         cell.classList.remove("winner");
     });
 }
+function checkWinner() {
+    for (const combination of winningCombinations) {
+        const [a, b, c] = combination;
+
+        if (
+            board[a] !== null &&
+            board[a] === board[b] &&
+            board[b] === board[c]
+        ) {
+            return combination;
+        }
+    }
+
+    return null;
+}
