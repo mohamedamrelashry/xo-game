@@ -70,3 +70,13 @@ function makeMove(index) {
     // Switch player
     currentPlayer = currentPlayer === "X" ? "O" : "X";
 }
+function resetBoard() {
+    board = Array(9).fill(null);
+    currentPlayer = "X";
+    gameOver = false;
+
+    cells.forEach(cell => {
+        cell.textContent = "";
+        cell.classList.remove("winner");
+    });
+}
