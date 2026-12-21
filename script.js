@@ -41,3 +41,42 @@ function checkWinner() {
 
     return null;
 }
+let board = [
+    null, null, null,
+    null, null, null,
+    null, null, null
+];
+function makeMove(index) {
+    // Prevent playing if the cell is occupied or game is over
+    if (board[index] !== null || gameOver) {
+        return;
+    }
+
+    // Store X or O
+    board[index] = currentPlayer;
+
+    // Display the mark
+    cells[index].textContent = currentPlayer;
+
+    // Check winner
+    const result = checkWinner();
+
+    if (result) {
+        console.log(`${result.winner} wins!`);
+        gameOver = true;
+        return;
+    }
+
+    // Switch player
+    currentPlayer = currentPlayer === "X" ? "O" : "X";
+}
+function resetBoard() {
+    board = Array(9).fill(null);
+    currentPlayer = "X";
+    gameOver = false;
+
+    cells.forEach(cell => {
+        cell.textContent = "";
+        cell.classList.remove("winner");
+    });
+}
