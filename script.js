@@ -6,6 +6,22 @@ const resetScoreButton = document.getElementById('reset-score');
 const scoreXElement = document.getElementById('score-x');
 const scoreOElement = document.getElementById('score-o');
 const scoreDrawElement = document.getElementById('score-draw');
+
+const winningCombinations = [
+    // Rows
+    [0, 1, 2],
+    [3, 4, 5],
+    [6, 7, 8],
+
+    // Columns
+    [0, 3, 6],
+    [1, 4, 7],
+    [2, 5, 8],
+
+    // Diagonals
+    [0, 4, 8],
+    [2, 4, 6]
+];
 function checkWinner() {
 
     for (const combination of winningCombinations) {
