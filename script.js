@@ -95,3 +95,16 @@ function checkWinner() {
 
     return null;
 }
+const winningCombination = checkWinner();
+
+if (winningCombination !== null) {
+    gameOver = true;
+
+    winningCombination.forEach(index => {
+        cells[index].classList.add("winner");
+    });
+
+    statusElement.textContent = `${currentPlayer} wins!`;
+
+    return;
+}
