@@ -41,6 +41,7 @@ function checkWinner() {
 
     return null;
 }
+
 let board = [
     null, null, null,
     null, null, null,
@@ -113,3 +114,5 @@ if (board.every(cell => cell !== null)) {
     statusElement.textContent = "It's a draw!";
     return;
 }
+
+//this is a commment for my branch pull request
